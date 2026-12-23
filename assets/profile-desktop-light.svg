@@ -1,273 +1,310 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 456" width="860" height="456" role="img" aria-label="Kholid Maulidi — Full-Stack Engineer. Frontend: Vue, TypeScript, JavaScript, Tailwind CSS, Bootstrap. Backend: Laravel, PHP, .NET, C#. Database: MySQL. Tools: Git, Docker, Figma.">
-  <defs>
-    <clipPath id="cardClip">
-      <rect x="1" y="1" width="858" height="454" rx="20"/>
-    </clipPath>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="100%" stop-color="#ffffff"/>
-    </linearGradient>
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity="0.6"/>
-    </pattern>
-    <radialGradient id="orbA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="orbB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="200%" y2="0%">
-      <stop offset="0%" stop-color="#0f766e"/>
-      <stop offset="28%" stop-color="#0f172a"/>
-      <stop offset="52%" stop-color="#0369a1"/>
-      <stop offset="76%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0f766e"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="8s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d9488" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0d9488" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0d9488"/>
-      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.25"/>
-    </linearGradient>
-    <linearGradient id="barGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.25"/>
-    </linearGradient>
-  </defs>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 448" width="860" height="448" role="img" aria-label="Kholid Maulidi — Full-Stack Engineer. Frontend: Vue, TypeScript, JavaScript, Tailwind CSS, Bootstrap. Backend: Laravel, PHP, .NET, C#. Database: MySQL. Tools: Git, Docker, Figma.">
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .orb-drift-a { animation: orbA 12s ease-in-out infinite; }
-      .orb-drift-b { animation: orbB 15s ease-in-out infinite; }
-      .status-ring { transform-origin: 53px 54px; animation: ringPulse 2.2s ease-out infinite; }
-      .blink { animation: blink 1.05s step-end infinite; }
+      .status-dot { animation: statusPulse 2.4s ease-in-out infinite; }
+      .cursor { animation: blink 1.05s step-end infinite; }
       .rot-1 { animation: rot1 9s ease-in-out infinite; }
       .rot-2 { opacity: 0; animation: rot2 9s ease-in-out infinite; }
       .rot-3 { opacity: 0; animation: rot3 9s ease-in-out infinite; }
-      .flow-line { stroke-dasharray: 5 5; animation: dashFlow 1.1s linear infinite; }
-      .pkt-1 { animation: pkt1 2.8s cubic-bezier(.4,0,.2,1) infinite; }
-      .pkt-2 { animation: pkt2 2.8s cubic-bezier(.4,0,.2,1) infinite; }
-      .pkt-ret { animation: pktRet 2.8s cubic-bezier(.4,0,.2,1) infinite; }
-      .node-1 { animation: nodeGlow1 2.8s ease-in-out infinite; }
-      .node-2 { animation: nodeGlow2 2.8s ease-in-out infinite; }
-      .node-3 { animation: nodeGlow3 2.8s ease-in-out infinite; }
-      .beam { animation: beamSweep 5.5s ease-in-out infinite; }
-      .pill-0{animation:pillGlow 7.2s ease-in-out 0.00s infinite;}
-.pill-1{animation:pillGlow 7.2s ease-in-out 0.42s infinite;}
-.pill-2{animation:pillGlow 7.2s ease-in-out 0.84s infinite;}
-.pill-3{animation:pillGlow 7.2s ease-in-out 1.26s infinite;}
-.pill-4{animation:pillGlow 7.2s ease-in-out 1.68s infinite;}
-.pill-5{animation:pillGlow 7.2s ease-in-out 2.10s infinite;}
-.pill-6{animation:pillGlow 7.2s ease-in-out 2.52s infinite;}
-.pill-7{animation:pillGlow 7.2s ease-in-out 2.94s infinite;}
-.pill-8{animation:pillGlow 7.2s ease-in-out 3.36s infinite;}
-.pill-9{animation:pillGlow 7.2s ease-in-out 3.78s infinite;}
-.pill-10{animation:pillGlow 7.2s ease-in-out 4.20s infinite;}
-.pill-11{animation:pillGlow 7.2s ease-in-out 4.62s infinite;}
-.pill-12{animation:pillGlow 7.2s ease-in-out 5.04s infinite;}
+      .wire { stroke-dasharray: 4 4; animation: wireFlow 1.2s linear infinite; }
+      .pkt-fwd-1 { animation: pktFwd1 3s ease-in-out infinite; }
+      .pkt-fwd-2 { animation: pktFwd2 3s ease-in-out infinite; }
+      .pkt-ret { animation: pktRet 3s ease-in-out infinite; }
+      .node-1 { animation: nGlow1 3s ease-in-out infinite; }
+      .node-2 { animation: nGlow2 3s ease-in-out infinite; }
+      .node-3 { animation: nGlow3 3s ease-in-out infinite; }
+      .chip-0{animation:chipStep 7.8s ease-in-out 0.00s infinite;}
+.chip-1{animation:chipStep 7.8s ease-in-out 0.45s infinite;}
+.chip-2{animation:chipStep 7.8s ease-in-out 0.90s infinite;}
+.chip-3{animation:chipStep 7.8s ease-in-out 1.35s infinite;}
+.chip-4{animation:chipStep 7.8s ease-in-out 1.80s infinite;}
+.chip-5{animation:chipStep 7.8s ease-in-out 2.25s infinite;}
+.chip-6{animation:chipStep 7.8s ease-in-out 2.70s infinite;}
+.chip-7{animation:chipStep 7.8s ease-in-out 3.15s infinite;}
+.chip-8{animation:chipStep 7.8s ease-in-out 3.60s infinite;}
+.chip-9{animation:chipStep 7.8s ease-in-out 4.05s infinite;}
+.chip-10{animation:chipStep 7.8s ease-in-out 4.50s infinite;}
+.chip-11{animation:chipStep 7.8s ease-in-out 4.95s infinite;}
+.chip-12{animation:chipStep 7.8s ease-in-out 5.40s infinite;}
 
-      .eq-0{transform-origin:530.0px 212px;animation:eqPulse 1.35s ease-in-out 0.00s infinite;}
-.eq-1{transform-origin:550.5px 212px;animation:eqPulse 1.63s ease-in-out 0.11s infinite;}
-.eq-2{transform-origin:571.0px 212px;animation:eqPulse 1.91s ease-in-out 0.22s infinite;}
-.eq-3{transform-origin:591.5px 212px;animation:eqPulse 2.19s ease-in-out 0.33s infinite;}
-.eq-4{transform-origin:612.0px 212px;animation:eqPulse 1.35s ease-in-out 0.44s infinite;}
-.eq-5{transform-origin:632.5px 212px;animation:eqPulse 1.63s ease-in-out 0.55s infinite;}
-.eq-6{transform-origin:653.0px 212px;animation:eqPulse 1.91s ease-in-out 0.66s infinite;}
-.eq-7{transform-origin:673.5px 212px;animation:eqPulse 2.19s ease-in-out 0.77s infinite;}
-.eq-8{transform-origin:694.0px 212px;animation:eqPulse 1.35s ease-in-out 0.88s infinite;}
-.eq-9{transform-origin:714.5px 212px;animation:eqPulse 1.63s ease-in-out 0.99s infinite;}
-.eq-10{transform-origin:735.0px 212px;animation:eqPulse 1.91s ease-in-out 1.10s infinite;}
-.eq-11{transform-origin:755.5px 212px;animation:eqPulse 2.19s ease-in-out 1.21s infinite;}
-.eq-12{transform-origin:776.0px 212px;animation:eqPulse 1.35s ease-in-out 1.32s infinite;}
-.eq-13{transform-origin:796.5px 212px;animation:eqPulse 1.63s ease-in-out 1.43s infinite;}
+      .g-0-0{animation:cell00 3.40s ease-in-out 0.00s infinite;}
+@keyframes cell00{0%,100%{fill:#ebedf0}50%{fill:#9be9a8}}
+.g-0-1{animation:cell01 4.75s ease-in-out 0.22s infinite;}
+@keyframes cell01{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-0-2{animation:cell02 3.85s ease-in-out 0.44s infinite;}
+@keyframes cell02{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-0-3{animation:cell03 5.20s ease-in-out 0.66s infinite;}
+@keyframes cell03{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-0-4{animation:cell04 4.30s ease-in-out 0.88s infinite;}
+@keyframes cell04{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-0-5{animation:cell05 3.40s ease-in-out 1.10s infinite;}
+@keyframes cell05{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-0-6{animation:cell06 4.75s ease-in-out 1.32s infinite;}
+@keyframes cell06{0%,100%{fill:#ebedf0}50%{fill:#9be9a8}}
+.g-0-7{animation:cell07 3.85s ease-in-out 1.54s infinite;}
+@keyframes cell07{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-0-8{animation:cell08 5.20s ease-in-out 1.76s infinite;}
+@keyframes cell08{0%,100%{fill:#216e39}50%{fill:#40c463}}
+.g-0-9{animation:cell09 4.30s ease-in-out 1.98s infinite;}
+@keyframes cell09{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-0-10{animation:cell010 3.40s ease-in-out 2.20s infinite;}
+@keyframes cell010{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-0-11{animation:cell011 4.75s ease-in-out 2.42s infinite;}
+@keyframes cell011{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-0-12{animation:cell012 3.85s ease-in-out 2.64s infinite;}
+@keyframes cell012{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-0-13{animation:cell013 5.20s ease-in-out 2.86s infinite;}
+@keyframes cell013{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-1-0{animation:cell10 3.40s ease-in-out 0.44s infinite;}
+@keyframes cell10{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-1-1{animation:cell11 4.75s ease-in-out 0.66s infinite;}
+@keyframes cell11{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-1-2{animation:cell12 3.85s ease-in-out 0.88s infinite;}
+@keyframes cell12{0%,100%{fill:#ebedf0}50%{fill:#9be9a8}}
+.g-1-3{animation:cell13 5.20s ease-in-out 1.10s infinite;}
+@keyframes cell13{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-1-4{animation:cell14 4.30s ease-in-out 1.32s infinite;}
+@keyframes cell14{0%,100%{fill:#216e39}50%{fill:#40c463}}
+.g-1-5{animation:cell15 3.40s ease-in-out 1.54s infinite;}
+@keyframes cell15{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-1-6{animation:cell16 4.75s ease-in-out 1.76s infinite;}
+@keyframes cell16{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-1-7{animation:cell17 3.85s ease-in-out 1.98s infinite;}
+@keyframes cell17{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-1-8{animation:cell18 5.20s ease-in-out 2.20s infinite;}
+@keyframes cell18{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-1-9{animation:cell19 4.30s ease-in-out 2.42s infinite;}
+@keyframes cell19{0%,100%{fill:#216e39}50%{fill:#40c463}}
+.g-1-10{animation:cell110 3.40s ease-in-out 2.64s infinite;}
+@keyframes cell110{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-1-11{animation:cell111 4.75s ease-in-out 2.86s infinite;}
+@keyframes cell111{0%,100%{fill:#ebedf0}50%{fill:#9be9a8}}
+.g-1-12{animation:cell112 3.85s ease-in-out 3.08s infinite;}
+@keyframes cell112{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-1-13{animation:cell113 5.20s ease-in-out 0.10s infinite;}
+@keyframes cell113{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-2-0{animation:cell20 3.40s ease-in-out 0.88s infinite;}
+@keyframes cell20{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-2-1{animation:cell21 4.75s ease-in-out 1.10s infinite;}
+@keyframes cell21{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-2-2{animation:cell22 3.85s ease-in-out 1.32s infinite;}
+@keyframes cell22{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-2-3{animation:cell23 5.20s ease-in-out 1.54s infinite;}
+@keyframes cell23{0%,100%{fill:#216e39}50%{fill:#40c463}}
+.g-2-4{animation:cell24 4.30s ease-in-out 1.76s infinite;}
+@keyframes cell24{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-2-5{animation:cell25 3.40s ease-in-out 1.98s infinite;}
+@keyframes cell25{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-2-6{animation:cell26 4.75s ease-in-out 2.20s infinite;}
+@keyframes cell26{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-2-7{animation:cell27 3.85s ease-in-out 2.42s infinite;}
+@keyframes cell27{0%,100%{fill:#ebedf0}50%{fill:#9be9a8}}
+.g-2-8{animation:cell28 5.20s ease-in-out 2.64s infinite;}
+@keyframes cell28{0%,100%{fill:#30a14e}50%{fill:#216e39}}
+.g-2-9{animation:cell29 4.30s ease-in-out 2.86s infinite;}
+@keyframes cell29{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-2-10{animation:cell210 3.40s ease-in-out 3.08s infinite;}
+@keyframes cell210{0%,100%{fill:#216e39}50%{fill:#40c463}}
+.g-2-11{animation:cell211 4.75s ease-in-out 0.10s infinite;}
+@keyframes cell211{0%,100%{fill:#40c463}50%{fill:#30a14e}}
+.g-2-12{animation:cell212 3.85s ease-in-out 0.32s infinite;}
+@keyframes cell212{0%,100%{fill:#9be9a8}50%{fill:#40c463}}
+.g-2-13{animation:cell213 5.20s ease-in-out 0.54s infinite;}
+@keyframes cell213{0%,100%{fill:#40c463}50%{fill:#30a14e}}
 
     }
     @media (prefers-reduced-motion: reduce) {
-      .rot-2, .rot-3, .pkt-1, .pkt-2, .pkt-ret, .status-ring { opacity: 0; }
+      .rot-2, .rot-3, .pkt-fwd-1, .pkt-fwd-2, .pkt-ret { opacity: 0; }
     }
-    @keyframes orbA { 0%,100%{transform:translate(0,0)} 50%{transform:translate(38px,22px)} }
-    @keyframes orbB { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-34px,-18px)} }
-    @keyframes ringPulse { 0%{transform:scale(0.8);opacity:0.85} 100%{transform:scale(2.5);opacity:0} }
+    @keyframes statusPulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
     @keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
-    @keyframes rot1 { 0%,25%{opacity:1;transform:translateY(0)} 29%,96%{opacity:0;transform:translateY(-6px)} 100%{opacity:1;transform:translateY(0)} }
-    @keyframes rot2 { 0%,29%{opacity:0;transform:translateY(6px)} 33%,58%{opacity:1;transform:translateY(0)} 62%,100%{opacity:0;transform:translateY(-6px)} }
-    @keyframes rot3 { 0%,62%{opacity:0;transform:translateY(6px)} 66%,91%{opacity:1;transform:translateY(0)} 95%,100%{opacity:0;transform:translateY(-6px)} }
-    @keyframes dashFlow { to { stroke-dashoffset: -20; } }
-    @keyframes pkt1 { 0%,4%{opacity:0;transform:translateX(0)} 10%,30%{opacity:1} 34%,100%{opacity:0;transform:translateX(23px)} }
-    @keyframes pkt2 { 0%,34%{opacity:0;transform:translateX(0)} 40%,60%{opacity:1} 64%,100%{opacity:0;transform:translateX(23px)} }
+    @keyframes rot1 { 0%,25%{opacity:1;transform:translateY(0)} 29%,96%{opacity:0;transform:translateY(-5px)} 100%{opacity:1;transform:translateY(0)} }
+    @keyframes rot2 { 0%,29%{opacity:0;transform:translateY(5px)} 33%,58%{opacity:1;transform:translateY(0)} 62%,100%{opacity:0;transform:translateY(-5px)} }
+    @keyframes rot3 { 0%,62%{opacity:0;transform:translateY(5px)} 66%,91%{opacity:1;transform:translateY(0)} 95%,100%{opacity:0;transform:translateY(-5px)} }
+    @keyframes wireFlow { to { stroke-dashoffset: -16; } }
+    @keyframes pktFwd1 { 0%,4%{opacity:0;transform:translateX(0)} 10%,30%{opacity:1} 34%,100%{opacity:0;transform:translateX(23px)} }
+    @keyframes pktFwd2 { 0%,34%{opacity:0;transform:translateX(0)} 40%,60%{opacity:1} 64%,100%{opacity:0;transform:translateX(23px)} }
     @keyframes pktRet { 0%,64%{opacity:0;transform:translateX(0)} 70%,90%{opacity:1} 96%,100%{opacity:0;transform:translateX(-124px)} }
-    @keyframes nodeGlow1 { 0%,20%{stroke:#0d9488} 35%,100%{stroke:#cbd5e1} }
-    @keyframes nodeGlow2 { 0%,28%{stroke:#cbd5e1} 36%,56%{stroke:#0d9488} 68%,100%{stroke:#cbd5e1} }
-    @keyframes nodeGlow3 { 0%,56%{stroke:#cbd5e1} 64%,84%{stroke:#0d9488} 96%,100%{stroke:#cbd5e1} }
-    @keyframes beamSweep { 0%{transform:translateX(-180px);opacity:0} 20%,80%{opacity:1} 100%{transform:translateX(840px);opacity:0} }
-    @keyframes pillGlow { 0%,12%,100%{fill:#ffffff;stroke:#cbd5e1} 5%,8%{fill:#f0fdfa;stroke:#0d9488} }
-    @keyframes eqPulse { 0%,100%{transform:scaleY(0.45)} 50%{transform:scaleY(1.0)} }
+    @keyframes nGlow1 { 0%,24%{stroke:#1f2328} 34%,100%{stroke:#d0d7de} }
+    @keyframes nGlow2 { 0%,30%{stroke:#d0d7de} 36%,58%{stroke:#1f2328} 68%,100%{stroke:#d0d7de} }
+    @keyframes nGlow3 { 0%,58%{stroke:#d0d7de} 64%,86%{stroke:#1f2328} 96%,100%{stroke:#d0d7de} }
+    @keyframes chipStep { 0%,10%,100%{fill:#f6f8fa;stroke:#d0d7de} 4%,7%{fill:#eaeef2;stroke:#59636e} }
   </style>
 
-  <!-- Main Glass Card -->
-  <g clip-path="url(#cardClip)">
-    <rect x="1" y="1" width="858" height="454" rx="20" fill="url(#bgGrad)"/>
-    <rect x="1" y="1" width="858" height="454" fill="url(#dotGrid)"/>
-    <circle class="orb-drift-a" cx="170" cy="80" r="240" fill="url(#orbA)"/>
-    <circle class="orb-drift-b" cx="720" cy="360" r="260" fill="url(#orbB)"/>
+  <!-- Crisp Flat GitHub Card -->
+  <rect x="0.5" y="0.5" width="859" height="447" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
 
-    <!-- Status Pill -->
-    <rect x="38" y="40" width="248" height="28" rx="14" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
-    <circle class="status-ring" cx="53" cy="54" r="4.5" fill="none" stroke="#0d9488" stroke-width="1.5"/>
-    <circle cx="53" cy="54" r="3.8" fill="#0d9488"/>
-    <text x="67" y="57.5" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="0.9" fill="#0f766e">FULL-STACK ENGINEER · ACTIVE</text>
+  <!-- Minimal Status Line (no pill box) -->
+  <circle class="status-dot" cx="44" cy="52" r="4" fill="#1a7f37"/>
+  <text x="56" y="56" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#59636e">full-stack engineer</text>
 
-    <!-- Animated Gradient Hero Name -->
-    <text x="36" y="128" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#titleGrad)">Kholid Maulidi</text>
+  <!-- Crisp Solid Title -->
+  <text x="38" y="114" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.1" fill="#1f2328">Kholid Maulidi</text>
 
-    <!-- Rotating 3-phrase Tagline -->
-    <g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#334155">
-      <text class="rot-1" x="38" y="166">Building internal operational tools &amp; REST APIs</text>
-      <text class="rot-2" x="38" y="166">From database architecture to production UI</text>
-      <text class="rot-3" x="38" y="166">Shipping reliable apps with .NET, Vue &amp; Laravel</text>
-    </g>
+  <!-- Rotating 3-Phrase Subtitle -->
+  <g font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#32383f">
+    <text class="rot-1" x="38" y="152">Building internal operational tools &amp; REST APIs.</text>
+    <text class="rot-2" x="38" y="152">From database architecture to production UI.</text>
+    <text class="rot-3" x="38" y="152">Shipping reliable apps with .NET, Vue &amp; Laravel.</text>
+  </g>
 
-    <!-- Terminal Hint Line -->
-    <text x="38" y="204" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" fill="#64748b">
-      <tspan fill="#0d9488">&gt;</tspan> most recent work lives in private repos<tspan class="blink" fill="#0d9488"> _</tspan>
-    </text>
+  <!-- Monospace Comment + Solid Block Cursor -->
+  <text x="38" y="196" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" fill="#6e7781">// most recent work lives in private repos</text>
+  <rect class="cursor" x="325" y="185" width="7" height="13" rx="1" fill="#1a7f37"/>
 
-    <!-- Right System Pipeline & Telemetry Panel -->
-    <g>
-      <rect x="504" y="34" width="320" height="196" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-      <path d="M504 48a14 14 0 0 1 14-14h292a14 14 0 0 1 14 14v16H504V48z" fill="#f1f5f9"/>
-      <line x1="504" y1="64" x2="824" y2="64" stroke="#cbd5e1" stroke-width="1"/>
-      <circle cx="520" cy="49" r="4" fill="#ff5f57"/>
-      <circle cx="534" cy="49" r="4" fill="#febc2e"/>
-      <circle cx="548" cy="49" r="4" fill="#28c840"/>
-      <text x="562" y="52.5" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">system.pipeline</text>
-      <rect x="748" y="40" width="64" height="18" rx="9" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
-      <text x="780" y="52" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9" font-weight="700" fill="#0f766e">200 OK</text>
+  <!-- Right Minimal Schematic Panel -->
+  <g>
+    <rect x="500" y="32" width="324" height="192" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <path d="M500 42a10 10 0 0 1 10-10h304a10 10 0 0 1 10 10v20H500V42z" fill="#f6f8fa"/>
+    <line x1="500" y1="62" x2="824" y2="62" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="517" cy="47" r="3.5" fill="#d0d7de"/>
+    <circle cx="529" cy="47" r="3.5" fill="#d0d7de"/>
+    <circle cx="541" cy="47" r="3.5" fill="#d0d7de"/>
+    <text x="556" y="51" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" fill="#59636e">pipeline.trace</text>
+    <text x="808" y="51" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1a7f37">200 OK</text>
 
-      <!-- Connectors -->
-      <line class="flow-line" x1="602" y1="109" x2="625" y2="109" stroke="#0d9488" stroke-width="1.6"/>
-      <line class="flow-line" x1="703" y1="109" x2="726" y2="109" stroke="#0284c7" stroke-width="1.6"/>
-      <line x1="563" y1="138" x2="765" y2="138" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4"/>
+    <!-- Connectors -->
+    <line class="wire" x1="598" y1="104" x2="623" y2="104" stroke="#59636e" stroke-width="1.4"/>
+    <line class="wire" x1="701" y1="104" x2="726" y2="104" stroke="#59636e" stroke-width="1.4"/>
+    <line x1="559" y1="132" x2="765" y2="132" stroke="#d8dee4" stroke-width="1" stroke-dasharray="3 3"/>
 
-      <!-- Nodes -->
-      <rect class="node-1" x="524" y="80" width="78" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
-      <text x="563" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">CLIENT</text>
-      <text x="563" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b">Vue · TS</text>
+    <!-- Nodes -->
+    <rect class="node-1" x="520" y="78" width="78" height="52" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+    <text x="559" y="102" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">CLIENT</text>
+    <text x="559" y="117" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" fill="#59636e">Vue · TS</text>
 
-      <rect class="node-2" x="625" y="80" width="78" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
-      <text x="664" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">API</text>
-      <text x="664" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b">.NET · PHP</text>
+    <rect class="node-2" x="623" y="78" width="78" height="52" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+    <text x="662" y="102" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">API</text>
+    <text x="662" y="117" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" fill="#59636e">.NET · PHP</text>
 
-      <rect class="node-3" x="726" y="80" width="78" height="58" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.4"/>
-      <text x="765" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0f172a">DB</text>
-      <text x="765" y="122" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" fill="#64748b">MySQL</text>
+    <rect class="node-3" x="726" y="78" width="78" height="52" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+    <text x="765" y="102" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#1f2328">DB</text>
+    <text x="765" y="117" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="9.5" fill="#59636e">MySQL</text>
 
-      <!-- Moving Data Packets -->
-      <circle class="pkt-1" cx="602" cy="109" r="3.6" fill="#0d9488"/>
-      <circle class="pkt-2" cx="703" cy="109" r="3.6" fill="#0284c7"/>
-      <circle class="pkt-ret" cx="726" cy="138" r="2.8" fill="#0d9488"/>
+    <!-- Solid Moving Packets -->
+    <circle class="pkt-fwd-1" cx="598" cy="104" r="3.2" fill="#1a7f37"/>
+    <circle class="pkt-fwd-2" cx="701" cy="104" r="3.2" fill="#1a7f37"/>
+    <circle class="pkt-ret" cx="724" cy="132" r="2.5" fill="#59636e"/>
 
-      <!-- Telemetry Bars -->
-      <text x="524" y="162" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.8" fill="#64748b">REQUEST STREAM</text>
-      <text x="804" y="162" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#0d9488">LIVE</text>
-      <rect class="eq-0" x="524.0" y="198" width="12" height="14" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-1" x="544.5" y="188" width="12" height="24" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-<rect class="eq-2" x="565.0" y="194" width="12" height="18" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-3" x="585.5" y="182" width="12" height="30" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-<rect class="eq-4" x="606.0" y="190" width="12" height="22" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-5" x="626.5" y="178" width="12" height="34" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-<rect class="eq-6" x="647.0" y="186" width="12" height="26" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-7" x="667.5" y="196" width="12" height="16" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-<rect class="eq-8" x="688.0" y="184" width="12" height="28" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-9" x="708.5" y="192" width="12" height="20" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-<rect class="eq-10" x="729.0" y="180" width="12" height="32" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-11" x="749.5" y="194" width="12" height="18" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-<rect class="eq-12" x="770.0" y="187" width="12" height="25" rx="3" fill="url(#barGrad)" opacity="0.88"/>
-<rect class="eq-13" x="790.5" y="197" width="12" height="15" rx="3" fill="url(#barGrad2)" opacity="0.88"/>
-
-    </g>
-
-    <!-- Sweeping Divider Line -->
-    <line x1="38" y1="250" x2="822" y2="250" stroke="#e2e8f0" stroke-width="1"/>
-    <rect class="beam" x="38" y="249" width="160" height="2" rx="1" fill="url(#sweepGrad)"/>
-
-    <!-- Tech Stack Matrix -->
-    <text x="38" y="290" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#64748b">FRONTEND</text>
-<g>
-        <rect class="pill-bg pill-0" x="142" y="271" width="61" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="157" cy="286" r="4.2" fill="#42b883"/>
-        <text x="168" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Vue</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-1" x="213" y="271" width="114" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="228" cy="286" r="4.2" fill="#3178c6"/>
-        <text x="239" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">TypeScript</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-2" x="337" y="271" width="114" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="352" cy="286" r="4.2" fill="#eab308"/>
-        <text x="363" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">JavaScript</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-3" x="461" y="271" width="129" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="476" cy="286" r="4.2" fill="#38bdf8"/>
-        <text x="487" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Tailwind CSS</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-4" x="600" y="271" width="106" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="615" cy="286" r="4.2" fill="#8b5cf6"/>
-        <text x="626" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Bootstrap</text>
-      </g>
-<text x="38" y="333" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#64748b">BACKEND</text>
-<g>
-        <rect class="pill-bg pill-5" x="142" y="314" width="91" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="157" cy="329" r="4.2" fill="#ff2d20"/>
-        <text x="168" y="333" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Laravel</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-6" x="243" y="314" width="61" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="258" cy="329" r="4.2" fill="#8892bf"/>
-        <text x="269" y="333" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">PHP</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-7" x="314" y="314" width="68" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="329" cy="329" r="4.2" fill="#a78bfa"/>
-        <text x="340" y="333" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">.NET</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-8" x="392" y="314" width="53" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="407" cy="329" r="4.2" fill="#22c55e"/>
-        <text x="418" y="333" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">C#</text>
-      </g>
-<text x="38" y="376" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#64748b">DATABASE</text>
-<g>
-        <rect class="pill-bg pill-9" x="142" y="357" width="76" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="157" cy="372" r="4.2" fill="#0ea5e9"/>
-        <text x="168" y="376" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">MySQL</text>
-      </g>
-<text x="38" y="419" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#64748b">TOOLS</text>
-<g>
-        <rect class="pill-bg pill-10" x="142" y="400" width="61" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="157" cy="415" r="4.2" fill="#f05032"/>
-        <text x="168" y="419" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Git</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-11" x="213" y="400" width="84" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="228" cy="415" r="4.2" fill="#2496ed"/>
-        <text x="239" y="419" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Docker</text>
-      </g>
-<g>
-        <rect class="pill-bg pill-12" x="307" y="400" width="76" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
-        <circle cx="322" cy="415" r="4.2" fill="#f24e1e"/>
-        <text x="333" y="419" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Figma</text>
-      </g>
+    <!-- GitHub-Native Contribution Pixel Grid -->
+    <text x="520" y="156" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#6e7781">ACTIVITY</text>
+    <rect class="g-0-0" x="520.0" y="166.0" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-1" x="540.9" y="166.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-2" x="561.8" y="166.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-3" x="582.7" y="166.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-4" x="603.6" y="166.0" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-5" x="624.5" y="166.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-6" x="645.4" y="166.0" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-7" x="666.3" y="166.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-8" x="687.2" y="166.0" width="12" height="12" rx="2.5" fill="#216e39" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-9" x="708.1" y="166.0" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-10" x="729.0" y="166.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-11" x="749.9" y="166.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-12" x="770.8" y="166.0" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-0-13" x="791.7" y="166.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-0" x="520.0" y="183.5" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-1" x="540.9" y="183.5" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-2" x="561.8" y="183.5" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-3" x="582.7" y="183.5" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-4" x="603.6" y="183.5" width="12" height="12" rx="2.5" fill="#216e39" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-5" x="624.5" y="183.5" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-6" x="645.4" y="183.5" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-7" x="666.3" y="183.5" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-8" x="687.2" y="183.5" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-9" x="708.1" y="183.5" width="12" height="12" rx="2.5" fill="#216e39" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-10" x="729.0" y="183.5" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-11" x="749.9" y="183.5" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-12" x="770.8" y="183.5" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-1-13" x="791.7" y="183.5" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-0" x="520.0" y="201.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-1" x="540.9" y="201.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-2" x="561.8" y="201.0" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-3" x="582.7" y="201.0" width="12" height="12" rx="2.5" fill="#216e39" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-4" x="603.6" y="201.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-5" x="624.5" y="201.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-6" x="645.4" y="201.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-7" x="666.3" y="201.0" width="12" height="12" rx="2.5" fill="#ebedf0" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-8" x="687.2" y="201.0" width="12" height="12" rx="2.5" fill="#30a14e" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-9" x="708.1" y="201.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-10" x="729.0" y="201.0" width="12" height="12" rx="2.5" fill="#216e39" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-11" x="749.9" y="201.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-12" x="770.8" y="201.0" width="12" height="12" rx="2.5" fill="#9be9a8" stroke="#d8dee4" stroke-width="0.6"/>
+<rect class="g-2-13" x="791.7" y="201.0" width="12" height="12" rx="2.5" fill="#40c463" stroke="#d8dee4" stroke-width="0.6"/>
 
   </g>
-  <rect x="1" y="1" width="858" height="454" rx="20" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Crisp Hairline Divider -->
+  <line x1="38" y1="246" x2="822" y2="246" stroke="#d8dee4" stroke-width="1"/>
+
+  <!-- Tech Stack Matrix -->
+  <text x="38" y="290" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#6e7781">FRONTEND</text>
+<g>
+        <rect class="chip-0" x="142" y="271" width="57" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="156" cy="286" r="3.8" fill="#41b883"/>
+        <text x="167" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Vue</text>
+      </g>
+<g>
+        <rect class="chip-1" x="209" y="271" width="100" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="223" cy="286" r="3.8" fill="#3178c6"/>
+        <text x="234" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">TypeScript</text>
+      </g>
+<g>
+        <rect class="chip-2" x="319" y="271" width="100" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="333" cy="286" r="3.8" fill="#f1e05a"/>
+        <text x="344" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">JavaScript</text>
+      </g>
+<g>
+        <rect class="chip-3" x="429" y="271" width="115" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="443" cy="286" r="3.8" fill="#38bdf8"/>
+        <text x="454" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Tailwind CSS</text>
+      </g>
+<g>
+        <rect class="chip-4" x="554" y="271" width="92" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="568" cy="286" r="3.8" fill="#7952b3"/>
+        <text x="579" y="290" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Bootstrap</text>
+      </g>
+<text x="38" y="332" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#6e7781">BACKEND</text>
+<g>
+        <rect class="chip-5" x="142" y="313" width="81" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="156" cy="328" r="3.8" fill="#ff2d20"/>
+        <text x="167" y="332" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Laravel</text>
+      </g>
+<g>
+        <rect class="chip-6" x="233" y="313" width="60" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="247" cy="328" r="3.8" fill="#777bb4"/>
+        <text x="258" y="332" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">PHP</text>
+      </g>
+<g>
+        <rect class="chip-7" x="303" y="313" width="64" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="317" cy="328" r="3.8" fill="#7c5dfa"/>
+        <text x="328" y="332" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">.NET</text>
+      </g>
+<g>
+        <rect class="chip-8" x="377" y="313" width="51" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="391" cy="328" r="3.8" fill="#178600"/>
+        <text x="402" y="332" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">C#</text>
+      </g>
+<text x="38" y="374" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#6e7781">DATABASE</text>
+<g>
+        <rect class="chip-9" x="142" y="355" width="77" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="156" cy="370" r="3.8" fill="#00758f"/>
+        <text x="167" y="374" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">MySQL</text>
+      </g>
+<text x="38" y="416" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#6e7781">TOOLS</text>
+<g>
+        <rect class="chip-10" x="142" y="397" width="52" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="156" cy="412" r="3.8" fill="#f05032"/>
+        <text x="167" y="416" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Git</text>
+      </g>
+<g>
+        <rect class="chip-11" x="204" y="397" width="77" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="218" cy="412" r="3.8" fill="#2496ed"/>
+        <text x="229" y="416" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Docker</text>
+      </g>
+<g>
+        <rect class="chip-12" x="291" y="397" width="71" height="30" rx="8" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <circle cx="305" cy="412" r="3.8" fill="#a259ff"/>
+        <text x="316" y="416" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#32383f">Figma</text>
+      </g>
+
 </svg>
