@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 116" width="860" height="116" role="img" aria-label="Pac-Man chasing AI agents: Claude, Codex, and Antigravity">
+  <defs>
+    <clipPath id="chaseClip">
+      <rect x="1" y="1" width="858" height="114" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .parade { animation: paradeMove 11s linear infinite; }
+      .jaw-top { transform-origin: 0px 0px; animation: chompTop 0.28s ease-in-out infinite alternate; }
+      .jaw-bot { transform-origin: 0px 0px; animation: chompBot 0.28s ease-in-out infinite alternate; }
+      .ghost-bob { animation: ghostBob 0.56s ease-in-out infinite alternate; }
+      .dot-live { animation: dotPulse 2.4s ease-in-out infinite; }
+      .pl-0{animation:plAnim0 11s linear infinite;}
+@keyframes plAnim0{0%,29.97%{opacity:1}30.32%,98.80%{opacity:0}100%{opacity:1}}
+.pl-1{animation:plAnim1 11s linear infinite;}
+@keyframes plAnim1{0%,32.23%{opacity:1}32.58%,98.80%{opacity:0}100%{opacity:1}}
+.pl-2{animation:plAnim2 11s linear infinite;}
+@keyframes plAnim2{0%,34.49%{opacity:1}34.84%,98.80%{opacity:0}100%{opacity:1}}
+.pl-3{animation:plAnim3 11s linear infinite;}
+@keyframes plAnim3{0%,36.75%{opacity:1}37.10%,98.80%{opacity:0}100%{opacity:1}}
+.pl-4{animation:plAnim4 11s linear infinite;}
+@keyframes plAnim4{0%,39.00%{opacity:1}39.35%,98.80%{opacity:0}100%{opacity:1}}
+.pl-5{animation:plAnim5 11s linear infinite;}
+@keyframes plAnim5{0%,41.26%{opacity:1}41.61%,98.80%{opacity:0}100%{opacity:1}}
+.pl-6{animation:plAnim6 11s linear infinite;}
+@keyframes plAnim6{0%,43.52%{opacity:1}43.87%,98.80%{opacity:0}100%{opacity:1}}
+.pl-7{animation:plAnim7 11s linear infinite;}
+@keyframes plAnim7{0%,45.78%{opacity:1}46.13%,98.80%{opacity:0}100%{opacity:1}}
+.pl-8{animation:plAnim8 11s linear infinite;}
+@keyframes plAnim8{0%,48.04%{opacity:1}48.39%,98.80%{opacity:0}100%{opacity:1}}
+.pl-9{animation:plAnim9 11s linear infinite;}
+@keyframes plAnim9{0%,50.30%{opacity:1}50.65%,98.80%{opacity:0}100%{opacity:1}}
+.pl-10{animation:plAnim10 11s linear infinite;}
+@keyframes plAnim10{0%,52.55%{opacity:1}52.90%,98.80%{opacity:0}100%{opacity:1}}
+.pl-11{animation:plAnim11 11s linear infinite;}
+@keyframes plAnim11{0%,54.81%{opacity:1}55.16%,98.80%{opacity:0}100%{opacity:1}}
+.pl-12{animation:plAnim12 11s linear infinite;}
+@keyframes plAnim12{0%,57.07%{opacity:1}57.42%,98.80%{opacity:0}100%{opacity:1}}
+.pl-13{animation:plAnim13 11s linear infinite;}
+@keyframes plAnim13{0%,59.33%{opacity:1}59.68%,98.80%{opacity:0}100%{opacity:1}}
+.pl-14{animation:plAnim14 11s linear infinite;}
+@keyframes plAnim14{0%,61.59%{opacity:1}61.94%,98.80%{opacity:0}100%{opacity:1}}
+.pl-15{animation:plAnim15 11s linear infinite;}
+@keyframes plAnim15{0%,63.84%{opacity:1}64.19%,98.80%{opacity:0}100%{opacity:1}}
+.pl-16{animation:plAnim16 11s linear infinite;}
+@keyframes plAnim16{0%,66.10%{opacity:1}66.45%,98.80%{opacity:0}100%{opacity:1}}
+.pl-17{animation:plAnim17 11s linear infinite;}
+@keyframes plAnim17{0%,68.36%{opacity:1}68.71%,98.80%{opacity:0}100%{opacity:1}}
+.pl-18{animation:plAnim18 11s linear infinite;}
+@keyframes plAnim18{0%,70.62%{opacity:1}70.97%,98.80%{opacity:0}100%{opacity:1}}
+.pl-19{animation:plAnim19 11s linear infinite;}
+@keyframes plAnim19{0%,72.88%{opacity:1}73.23%,98.80%{opacity:0}100%{opacity:1}}
+.pl-20{animation:plAnim20 11s linear infinite;}
+@keyframes plAnim20{0%,75.13%{opacity:1}75.48%,98.80%{opacity:0}100%{opacity:1}}
+.pl-21{animation:plAnim21 11s linear infinite;}
+@keyframes plAnim21{0%,77.39%{opacity:1}77.74%,98.80%{opacity:0}100%{opacity:1}}
+.pl-22{animation:plAnim22 11s linear infinite;}
+@keyframes plAnim22{0%,79.65%{opacity:1}80.00%,98.80%{opacity:0}100%{opacity:1}}
+.pl-23{animation:plAnim23 11s linear infinite;}
+@keyframes plAnim23{0%,81.91%{opacity:1}82.26%,98.80%{opacity:0}100%{opacity:1}}
+.pl-24{animation:plAnim24 11s linear infinite;}
+@keyframes plAnim24{0%,84.17%{opacity:1}84.52%,98.80%{opacity:0}100%{opacity:1}}
+.pl-25{animation:plAnim25 11s linear infinite;}
+@keyframes plAnim25{0%,86.42%{opacity:1}86.77%,98.80%{opacity:0}100%{opacity:1}}
+.pl-26{animation:plAnim26 11s linear infinite;}
+@keyframes plAnim26{0%,88.68%{opacity:1}89.03%,98.80%{opacity:0}100%{opacity:1}}
+.pl-27{animation:plAnim27 11s linear infinite;}
+@keyframes plAnim27{0%,90.94%{opacity:1}91.29%,98.80%{opacity:0}100%{opacity:1}}
+.pl-28{animation:plAnim28 11s linear infinite;}
+@keyframes plAnim28{0%,93.20%{opacity:1}93.55%,98.80%{opacity:0}100%{opacity:1}}
+
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .parade { transform: translateX(284px); }
+      .jaw-top { transform: rotate(-28deg); }
+      .jaw-bot { transform: rotate(28deg); }
+    }
+    @keyframes paradeMove {
+      0% { transform: translateX(-340px); }
+      100% { transform: translateX(900px); }
+    }
+    @keyframes chompTop { from { transform: rotate(0deg); } to { transform: rotate(-34deg); } }
+    @keyframes chompBot { from { transform: rotate(0deg); } to { transform: rotate(34deg); } }
+    @keyframes ghostBob { from { transform: translateY(-2.4px); } to { transform: translateY(2.4px); } }
+    @keyframes dotPulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  </style>
+
+  <!-- Flat GitHub Primer Card -->
+  <g clip-path="url(#chaseClip)">
+    <rect x="0.5" y="0.5" width="859" height="115" rx="14" fill="#0d1117"/>
+
+    <!-- Header bar -->
+    <circle class="dot-live" cx="28" cy="22" r="3.4" fill="#3fb950"/>
+    <text x="39" y="25.5" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#8b949e">ai.workflow</text>
+    <text x="832" y="25.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10" fill="#6e7681">chasing: claude · codex · antigravity</text>
+    <line x1="1" y1="36" x2="859" y2="36" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Subtle track rail -->
+    <line x1="30" y1="66" x2="830" y2="66" stroke="#21262d" stroke-width="1" stroke-dasharray="2 6"/>
+
+    <!-- Eaten/uneaten commit pellets -->
+    <rect class="pl-0" x="34" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-1" x="62" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-2" x="90" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-3" x="118" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-4" x="146" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-5" x="174" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-6" x="202" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-7" x="230" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-8" x="258" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-9" x="286" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-10" x="314" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-11" x="342" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-12" x="370" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-13" x="398" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-14" x="426" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-15" x="454" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-16" x="482" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-17" x="510" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-18" x="538" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-19" x="566" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-20" x="594" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-21" x="622" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-22" x="650" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-23" x="678" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-24" x="706" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-25" x="734" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-26" x="762" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-27" x="790" y="64" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-28" x="818" y="64" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+
+
+    <!-- Animated Chase Parade -->
+    <g class="parade">
+      <!-- Pac-Man -->
+      <g transform="translate(0, 66) scale(1)">
+        <g class="jaw-top">
+          <path d="M -15 0 A 15 15 0 0 1 15 0 Z" fill="#f1e05a"/>
+          <circle cx="3" cy="-7.2" r="2.1" fill="#0d1117"/>
+        </g>
+        <g class="jaw-bot">
+          <path d="M -15 0 A 15 15 0 0 0 15 0 Z" fill="#f1e05a"/>
+        </g>
+      </g>
+
+      <!-- AI Agent Ghosts -->
+      
+      <g transform="translate(88, 66) scale(1)">
+        <g style="animation-delay:0s" class="ghost-bob">
+          <path d="M -14 14 L -14 -2 A 14 14 0 0 1 14 -2 L 14 14 L 9.5 10.5 L 5 14 L 0 10.5 L -5 14 L -9.5 10.5 Z" fill="#da7756"/>
+          <g stroke="#0d1117" stroke-width="2.1" stroke-linecap="round">
+      <line x1="0" y1="-8.5" x2="0" y2="2.5"/>
+      <line x1="-4.8" y1="-5.8" x2="4.8" y2="-0.2"/>
+      <line x1="-4.8" y1="-0.2" x2="4.8" y2="-5.8"/>
+    </g>
+        </g>
+        <text x="0" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#8b949e">Claude</text>
+      </g>
+
+      <g transform="translate(186, 66) scale(1)">
+        <g style="animation-delay:0.18s" class="ghost-bob">
+          <path d="M -14 14 L -14 -2 A 14 14 0 0 1 14 -2 L 14 14 L 9.5 10.5 L 5 14 L 0 10.5 L -5 14 L -9.5 10.5 Z" fill="#3fb950"/>
+          <g fill="none" stroke="#0d1117" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="-4.5,-6 -8,-2.8 -4.5,0.4"/>
+      <polyline points="4.5,-6 8,-2.8 4.5,0.4"/>
+      <line x1="1.3" y1="-6.6" x2="-1.3" y2="1"/>
+    </g>
+        </g>
+        <text x="0" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#8b949e">Codex</text>
+      </g>
+
+      <g transform="translate(292, 66) scale(1)">
+        <g style="animation-delay:0.36s" class="ghost-bob">
+          <path d="M -14 14 L -14 -2 A 14 14 0 0 1 14 -2 L 14 14 L 9.5 10.5 L 5 14 L 0 10.5 L -5 14 L -9.5 10.5 Z" fill="#58a6ff"/>
+          <g fill="none" stroke="#0d1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -5.8 2 L 0 -8.2 L 5.8 2"/>
+    <line x1="-3" y1="-1.8" x2="3" y2="-1.8"/>
+  </g>
+        </g>
+        <text x="0" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.2" font-weight="500" fill="#8b949e">Antigravity</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="115" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

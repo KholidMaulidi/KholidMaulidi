@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 112" width="380" height="112" role="img" aria-label="Pac-Man chasing AI agents: Claude, Codex, and Antigravity">
+  <defs>
+    <clipPath id="chaseClip">
+      <rect x="1" y="1" width="378" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .parade { animation: paradeMove 8.5s linear infinite; }
+      .jaw-top { transform-origin: 0px 0px; animation: chompTop 0.28s ease-in-out infinite alternate; }
+      .jaw-bot { transform-origin: 0px 0px; animation: chompBot 0.28s ease-in-out infinite alternate; }
+      .ghost-bob { animation: ghostBob 0.56s ease-in-out infinite alternate; }
+      .dot-live { animation: dotPulse 2.4s ease-in-out infinite; }
+      .pl-0{animation:plAnim0 8.5s linear infinite;}
+@keyframes plAnim0{0%,40.55%{opacity:1}40.90%,98.80%{opacity:0}100%{opacity:1}}
+.pl-1{animation:plAnim1 8.5s linear infinite;}
+@keyframes plAnim1{0%,44.13%{opacity:1}44.48%,98.80%{opacity:0}100%{opacity:1}}
+.pl-2{animation:plAnim2 8.5s linear infinite;}
+@keyframes plAnim2{0%,47.71%{opacity:1}48.06%,98.80%{opacity:0}100%{opacity:1}}
+.pl-3{animation:plAnim3 8.5s linear infinite;}
+@keyframes plAnim3{0%,51.29%{opacity:1}51.64%,98.80%{opacity:0}100%{opacity:1}}
+.pl-4{animation:plAnim4 8.5s linear infinite;}
+@keyframes plAnim4{0%,54.87%{opacity:1}55.22%,98.80%{opacity:0}100%{opacity:1}}
+.pl-5{animation:plAnim5 8.5s linear infinite;}
+@keyframes plAnim5{0%,58.46%{opacity:1}58.81%,98.80%{opacity:0}100%{opacity:1}}
+.pl-6{animation:plAnim6 8.5s linear infinite;}
+@keyframes plAnim6{0%,62.04%{opacity:1}62.39%,98.80%{opacity:0}100%{opacity:1}}
+.pl-7{animation:plAnim7 8.5s linear infinite;}
+@keyframes plAnim7{0%,65.62%{opacity:1}65.97%,98.80%{opacity:0}100%{opacity:1}}
+.pl-8{animation:plAnim8 8.5s linear infinite;}
+@keyframes plAnim8{0%,69.20%{opacity:1}69.55%,98.80%{opacity:0}100%{opacity:1}}
+.pl-9{animation:plAnim9 8.5s linear infinite;}
+@keyframes plAnim9{0%,72.78%{opacity:1}73.13%,98.80%{opacity:0}100%{opacity:1}}
+.pl-10{animation:plAnim10 8.5s linear infinite;}
+@keyframes plAnim10{0%,76.37%{opacity:1}76.72%,98.80%{opacity:0}100%{opacity:1}}
+.pl-11{animation:plAnim11 8.5s linear infinite;}
+@keyframes plAnim11{0%,79.95%{opacity:1}80.30%,98.80%{opacity:0}100%{opacity:1}}
+.pl-12{animation:plAnim12 8.5s linear infinite;}
+@keyframes plAnim12{0%,83.53%{opacity:1}83.88%,98.80%{opacity:0}100%{opacity:1}}
+.pl-13{animation:plAnim13 8.5s linear infinite;}
+@keyframes plAnim13{0%,87.11%{opacity:1}87.46%,98.80%{opacity:0}100%{opacity:1}}
+
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .parade { transform: translateX(74px); }
+      .jaw-top { transform: rotate(-28deg); }
+      .jaw-bot { transform: rotate(28deg); }
+    }
+    @keyframes paradeMove {
+      0% { transform: translateX(-250px); }
+      100% { transform: translateX(420px); }
+    }
+    @keyframes chompTop { from { transform: rotate(0deg); } to { transform: rotate(-34deg); } }
+    @keyframes chompBot { from { transform: rotate(0deg); } to { transform: rotate(34deg); } }
+    @keyframes ghostBob { from { transform: translateY(-2.4px); } to { transform: translateY(2.4px); } }
+    @keyframes dotPulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  </style>
+
+  <!-- Flat GitHub Primer Card -->
+  <g clip-path="url(#chaseClip)">
+    <rect x="0.5" y="0.5" width="379" height="111" rx="14" fill="#0d1117"/>
+
+    <!-- Header bar -->
+    <circle class="dot-live" cx="20" cy="22" r="3.4" fill="#3fb950"/>
+    <text x="31" y="25.5" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8b949e">ai.workflow</text>
+    <text x="362" y="25.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.2" fill="#6e7681">claude · codex · antigravity</text>
+    <line x1="1" y1="36" x2="379" y2="36" stroke="#21262d" stroke-width="1"/>
+
+    <!-- Subtle track rail -->
+    <line x1="18" y1="64" x2="362" y2="64" stroke="#21262d" stroke-width="1" stroke-dasharray="2 6"/>
+
+    <!-- Eaten/uneaten commit pellets -->
+    <rect class="pl-0" x="22" y="62" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-1" x="46" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-2" x="70" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-3" x="94" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-4" x="118" y="62" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-5" x="142" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-6" x="166" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-7" x="190" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-8" x="214" y="62" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-9" x="238" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-10" x="262" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-11" x="286" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+<rect class="pl-12" x="310" y="62" width="4.5" height="4.5" rx="1" fill="#39d353"/>
+<rect class="pl-13" x="334" y="62" width="4.5" height="4.5" rx="1" fill="#26a641"/>
+
+
+    <!-- Animated Chase Parade -->
+    <g class="parade">
+      <!-- Pac-Man -->
+      <g transform="translate(0, 64) scale(0.84)">
+        <g class="jaw-top">
+          <path d="M -15 0 A 15 15 0 0 1 15 0 Z" fill="#f1e05a"/>
+          <circle cx="3" cy="-7.2" r="2.1" fill="#0d1117"/>
+        </g>
+        <g class="jaw-bot">
+          <path d="M -15 0 A 15 15 0 0 0 15 0 Z" fill="#f1e05a"/>
+        </g>
+      </g>
+
+      <!-- AI Agent Ghosts -->
+      
+      <g transform="translate(64, 64) scale(0.84)">
+        <g style="animation-delay:0s" class="ghost-bob">
+          <path d="M -14 14 L -14 -2 A 14 14 0 0 1 14 -2 L 14 14 L 9.5 10.5 L 5 14 L 0 10.5 L -5 14 L -9.5 10.5 Z" fill="#da7756"/>
+          <g stroke="#0d1117" stroke-width="2.1" stroke-linecap="round">
+      <line x1="0" y1="-8.5" x2="0" y2="2.5"/>
+      <line x1="-4.8" y1="-5.8" x2="4.8" y2="-0.2"/>
+      <line x1="-4.8" y1="-0.2" x2="4.8" y2="-5.8"/>
+    </g>
+        </g>
+        <text x="0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.6" font-weight="500" fill="#8b949e">Claude</text>
+      </g>
+
+      <g transform="translate(134, 64) scale(0.84)">
+        <g style="animation-delay:0.18s" class="ghost-bob">
+          <path d="M -14 14 L -14 -2 A 14 14 0 0 1 14 -2 L 14 14 L 9.5 10.5 L 5 14 L 0 10.5 L -5 14 L -9.5 10.5 Z" fill="#3fb950"/>
+          <g fill="none" stroke="#0d1117" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="-4.5,-6 -8,-2.8 -4.5,0.4"/>
+      <polyline points="4.5,-6 8,-2.8 4.5,0.4"/>
+      <line x1="1.3" y1="-6.6" x2="-1.3" y2="1"/>
+    </g>
+        </g>
+        <text x="0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.6" font-weight="500" fill="#8b949e">Codex</text>
+      </g>
+
+      <g transform="translate(210, 64) scale(0.84)">
+        <g style="animation-delay:0.36s" class="ghost-bob">
+          <path d="M -14 14 L -14 -2 A 14 14 0 0 1 14 -2 L 14 14 L 9.5 10.5 L 5 14 L 0 10.5 L -5 14 L -9.5 10.5 Z" fill="#58a6ff"/>
+          <g fill="none" stroke="#0d1117" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -5.8 2 L 0 -8.2 L 5.8 2"/>
+    <line x1="-3" y1="-1.8" x2="3" y2="-1.8"/>
+  </g>
+        </g>
+        <text x="0" y="38" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="9.6" font-weight="500" fill="#8b949e">Antigravity</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="379" height="111" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
