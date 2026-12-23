@@ -5,6 +5,6 @@
   <img src="./assets/profile-desktop-light.svg" alt="Kholid Maulidi, web developer. Frontend: Vue, TypeScript, JavaScript, Tailwind CSS, Bootstrap. Backend: Laravel, PHP, .NET, C#. Database: MySQL. Tools: Git, Docker, Figma.">
 </picture>
 
-Web developer from Indonesia. I build internal tools and web apps.
+Full Stack Engineering. I build internal tools and any apps.
 
 [LinkedIn](https://www.linkedin.com/in/kholidmaulidi)
