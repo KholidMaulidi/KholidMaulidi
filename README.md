@@ -17,13 +17,6 @@
 
   <br /><br />
 
-  <a href="https://kholid-s-portofolio-nw63.vercel.app">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg">
-      <img src="./assets/btn-portfolio-light.svg" alt="Portfolio" height="42">
-    </picture>
-  </a>
-  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/kholidmaulidi">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg">
